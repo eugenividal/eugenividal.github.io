@@ -76,25 +76,25 @@ make_resources <- function(key, doi, url) {
 # The bibliography remains the single source of publication metadata.
 pubs <- pubs |> mutate(year_sort = suppressWarnings(as.numeric(year))) |>
   arrange(desc(year_sort), title)
-cat("## Publication overview\\n\\n")
+cat("## Publication overview\n\n")
 overview <- pubs |>
   transmute(Year = year,
     Publication = paste0("[", vapply(title, clean_text, character(1)), "](#pub-", bibtexkey, ")"),
     Authors = vapply(author, format_authors, character(1)),
     Venue = ifelse(!is.na(journal) & journal != "", paste0("*", vapply(journal, clean_text, character(1)), "*"),
       ifelse(!is.na(booktitle) & booktitle != "", paste0("*", vapply(booktitle, clean_text, character(1)), "*"), "")))
-cat(knitr::kable(overview, format = "pipe", escape = FALSE), sep = "\\n")
-cat("\\n\\n## Abstracts and resources\\n\\n")
+cat(knitr::kable(overview, format = "pipe", escape = FALSE), sep = "\n")
+cat("\n\n## Abstracts and resources\n\n")
 for (i in seq_len(nrow(pubs))) {
   p <- pubs[i, ]
   title <- clean_text(p$title)
-  cat("### ", title, " {#pub-", p$bibtexkey, "}\\n\\n", sep = "")
-  cat("**", p$year, "** · ", format_authors(p$author), "\\n\\n", sep = "")
+  cat("### ", title, " {#pub-", p$bibtexkey, "}\n\n", sep = "")
+  cat("**", p$year, "** · ", format_authors(p$author), "\n\n", sep = "")
   venue <- if (!is.na(p$journal) && nzchar(p$journal)) clean_text(p$journal) else clean_text(p$booktitle)
-  if (nzchar(venue)) cat("*", venue, "*\\n\\n", sep = "")
+  if (nzchar(venue)) cat("*", venue, "*\n\n", sep = "")
   abstract <- clean_text(p$abstract)
-  if (nzchar(abstract)) cat("**Abstract.** ", abstract, "\\n\\n", sep = "")
+  if (nzchar(abstract)) cat("**Abstract.** ", abstract, "\n\n", sep = "")
   links <- make_resources(as.character(p$bibtexkey), p$doi, p$url)
-  if (nzchar(links)) cat("**Resources:** ", links, "\\n\\n", sep = "")
+  if (nzchar(links)) cat("**Resources:** ", links, "\n\n", sep = "")
 }
 ```
