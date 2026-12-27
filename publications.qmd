@@ -42,13 +42,15 @@ clean_text <- function(x) {
 }
 
 format_authors <- function(authors) {
-  a <- unlist(str_split(authors, "\\s+and\\s+"))
+  a <- unlist(authors, use.names = FALSE)
+  a <- a[!is.na(a)]
+  a <- unlist(str_split(a, "\\s+and\\s+"), use.names = FALSE)
   a <- str_replace_all(a, "[{}]", "")
   a <- ifelse(str_detect(a, ","), str_trim(str_extract(a, "^[^,]+")), str_trim(a))
   a <- str_replace(a, "^Richard P Mann$", "Mann")
   a <- str_replace(a, "^Vidal Tortosa$", "Vidal-Tortosa")
   a <- ifelse(a %in% c("Vidal-Tortosa", "Vidal Tortosa"), "**Vidal-Tortosa**", a)
-  if (length(a) > 4) paste0(paste(a[1:3], collapse = ", "), ", *et al.*") else paste(a, collapse = ", ")
+  paste(a, collapse = ", ")
 }
 
 make_link <- function(label, url) {
@@ -89,7 +91,7 @@ for (i in seq_len(nrow(pubs))) {
   p <- pubs[i, ]
   title <- clean_text(p$title)
   cat("### ", title, " {#pub-", p$bibtexkey, "}\n\n", sep = "")
-  cat("**", p$year, "** · ", format_authors(p$author), "\n\n", sep = "")
+  cat("**", p$year, "** · ", format_authors(p$author[[1]]), "\n\n", sep = "")
   venue <- if (!is.na(p$journal) && nzchar(p$journal)) clean_text(p$journal) else clean_text(p$booktitle)
   if (nzchar(venue)) cat("*", venue, "*\n\n", sep = "")
   abstract <- clean_text(p$abstract)
