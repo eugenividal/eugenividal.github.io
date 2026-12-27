@@ -31,6 +31,20 @@ for (field in c("doi", "url", "journal", "booktitle", "abstract")) {
   if (!field %in% names(pubs)) pubs[[field]] <- NA_character_
 }
 
+# Read abstract fields directly because bib2df may omit non-standard fields.
+bib_lines <- readLines("data/publications.bib", encoding = "UTF-8", warn = FALSE)
+entry_start <- grep("^@[[:alpha:]]+\\{", bib_lines)
+abstracts <- setNames(rep("", length(entry_start)),
+  sub("^@[[:alpha:]]+\\{([^,]+),.*$", "\\1", bib_lines[entry_start]))
+for (j in seq_along(entry_start)) {
+  end <- if (j < length(entry_start)) entry_start[j + 1] - 1L else length(bib_lines)
+  entry <- bib_lines[entry_start[j]:end]
+  field <- grep("^\\s*abstract\\s*=", entry, value = TRUE)
+  if (length(field)) abstracts[j] <- sub("\\},\\s*$", "",
+    sub("^\\s*abstract\\s*=\\s*\\{", "", field[1]))
+}
+pubs$abstract <- unname(abstracts[pubs$bibtexkey])
+
 clean_text <- function(x) {
   if (length(x) == 0 || is.na(x)) return("")
   x |>
