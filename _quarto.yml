@@ -9,38 +9,32 @@ project:
   output-dir: .
 
 website:
+  site-url: https://eugenividal.github.io/
+  description: "Research by Eugeni Vidal-Tortosa on cycling, active travel, transport planning and social inequalities."
   favicon: images/favicon.png
   navbar:
     pinned: false
     background: white
     foreground: black
-    
     left:
       - text: "Eugeni Vidal-Tortosa"
         href: index.qmd
-      # - text: Home
-      #   href: index.qmd  
       - text: Projects
         href: projects.qmd
       - text: Publications
         href: publications.qmd
       - text: Materials
         href: materials.qmd
-      # - text: Notebook
-      #   href: notebook.qmd
       - text: CV
         href: cv.qmd
-      # - text: News
-      #   href: updates.qmd
     right:
-     - id: language-menu
-       icon: globe
-       menu:
+      - id: language-menu
+        icon: globe
+        menu:
           - text: "English"
             href: index.html
           - text: "Catalan"
             href: ca/index.html
-
   page-footer:
     center: "© 2026 Eugeni Vidal-Tortosa • Designed and built with Quarto"
 

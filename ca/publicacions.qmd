@@ -5,7 +5,7 @@ editor: visual
 ---
 
 ::: lead
-Publicacions científiques i altres resultats de recerca. Sempre que és possible, també hi incloc el codi, les dades, les presentacions i altres recursos relacionats.
+Publicacions científiques i altres resultats de recerca. Seleccioneu un títol per consultar la pàgina individual i el resum en la llengua original. Sempre que és possible, també hi incloc el codi, les dades, les presentacions i altres recursos relacionats.
 :::
 
 ```{r}
@@ -40,7 +40,9 @@ clean_text <- function(x) {
 }
 
 format_authors <- function(authors) {
-  a <- unlist(str_split(authors, "\\s+and\\s+"))
+  a <- unlist(authors, use.names = FALSE)
+  a <- a[!is.na(a)]
+  a <- unlist(str_split(a, "\\s+and\\s+"), use.names = FALSE)
 
   # Remove braces
   a <- str_replace_all(a, "[{}]", "")
@@ -63,15 +65,12 @@ format_authors <- function(authors) {
     a
   )
 
-  if (length(a) > 4) {
-    paste0(paste(a[1:3], collapse = ", "), ", *et al.*")
-  } else {
-    paste(a, collapse = ", ")
-  }
+  paste(a, collapse = ", ")
 }
 
 make_link <- function(label, url) {
   if (is.null(url) || length(url) == 0 || is.na(url) || url == "") return(NULL)
+  if (!str_detect(url, "^(https?://|/)")) url <- paste0("../", url)
   paste0("[", label, "](", url, ")")
 }
 
@@ -108,8 +107,8 @@ pubs_table <- pubs |>
   mutate(
     key = as.character(bibtexkey),
     Any = year,
-    Publicació = clean_text(title),
-    Autoria = sapply(author, format_authors),
+    Publicació = paste0("[", clean_text(title), "](../publications/", key, ".html)"),
+    Autoria = vapply(author, format_authors, character(1)),
     Revista = case_when(
       !is.na(journal) & journal != "" ~ paste0("*", clean_text(journal), "*"),
       !is.na(booktitle) & booktitle != "" ~ paste0("*", clean_text(booktitle), "*"),

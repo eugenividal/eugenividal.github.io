@@ -1,0 +1,99 @@
+---
+title: "Infrastructure is not enough: Interactions between the environment, socioeconomic disadvantage, and cycling participation in England"
+author:
+  - "Eugeni Vidal-Tortosa"
+  - "Robin Lovelace"
+  - "Eva Heinen"
+  - "Richard P. Mann"
+lang: en
+description: "Journal of Transport and Land Use (2021)."
+format:
+  html:
+    include-in-header:
+      text: |
+        <meta name="google-site-verification" content="ddPZrTz8TuaEweUTnEQgxnHoVmd_y_unirRTl_BbVFE" />
+        <link rel="canonical" href="https://eugenividal.github.io/publications/vidal_tortosa_infrastructure_2021.html" />
+        <meta name="citation_title" content="Infrastructure is not enough: Interactions between the environment, socioeconomic disadvantage, and cycling participation in England" />
+        <meta name="citation_author" content="Eugeni Vidal-Tortosa" />
+        <meta name="citation_author" content="Robin Lovelace" />
+        <meta name="citation_author" content="Eva Heinen" />
+        <meta name="citation_author" content="Richard P. Mann" />
+        <meta name="citation_publication_date" content="2021/07" />
+        <meta name="citation_abstract_html_url" content="https://eugenividal.github.io/publications/vidal_tortosa_infrastructure_2021.html" />
+        <meta name="citation_journal_title" content="Journal of Transport and Land Use" />
+        <meta name="citation_volume" content="14" />
+        <meta name="citation_issue" content="1" />
+        <meta name="citation_firstpage" content="693" />
+        <meta name="citation_lastpage" content="714" />
+        <meta name="citation_doi" content="10.5198/jtlu.2021.1781" />
+        <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "ScholarlyArticle",
+          "@id": "https://eugenividal.github.io/publications/vidal_tortosa_infrastructure_2021.html#publication",
+          "url": "https://eugenividal.github.io/publications/vidal_tortosa_infrastructure_2021.html",
+          "name": "Infrastructure is not enough: Interactions between the environment, socioeconomic disadvantage, and cycling participation in England",
+          "headline": "Infrastructure is not enough: Interactions between the environment, socioeconomic disadvantage, and cycling participation in England",
+          "datePublished": "2021-07",
+          "mainEntityOfPage": "https://eugenividal.github.io/publications/vidal_tortosa_infrastructure_2021.html",
+          "author": [
+            {
+              "@type": "Person",
+              "name": "Eugeni Vidal-Tortosa",
+              "@id": "https://eugenividal.github.io/#person",
+              "sameAs": "https://orcid.org/0000-0001-5199-4103"
+            },
+            {
+              "@type": "Person",
+              "name": "Robin Lovelace"
+            },
+            {
+              "@type": "Person",
+              "name": "Eva Heinen"
+            },
+            {
+              "@type": "Person",
+              "name": "Richard P. Mann"
+            }
+          ],
+          "isPartOf": {
+            "@type": "PublicationIssue",
+            "issueNumber": "1",
+            "isPartOf": {
+              "@type": "PublicationVolume",
+              "volumeNumber": "14",
+              "isPartOf": {
+                "@type": "Periodical",
+                "name": "Journal of Transport and Land Use"
+              }
+            }
+          },
+          "abstract": "Cycling can be particularly beneﬁcial for socioeconomically disadvantaged populations for two main reasons. First, cycling enables access to opportunities that may be unaﬀordable by other modes. Second, cycling increases physical activity levels and, consequently, improves health. In this context, we analyze the extent to which socioeconomic disadvantage impacts cycling participation and cycling duration for both leisure and utility cycling. Then, we examine whether socioeconomic inequalities in cycling participation can be explained by the environment in which disadvantaged populations live. The study population includes 167,178 individuals, residing in 2,931 areas, and 326 Local Authorities. Data on individual factors were drawn from the Active Lives Survey and data on environmental factors from several sources. Descriptive statistics and multilevel regression models were estimated. We found that the likelihood of cycling is lower among people living in deprived areas than among people living in non-deprived areas. This diﬀerence is signiﬁcant for leisure, but also for utility cycling when controlling for individual and environmental factors. However, cyclists living in deprived areas are more likely to cycle longer per week than cyclists living in non-deprived areas, particularly for utility cycling. We also found that cycling infrastructure and greater levels of cyclability are higher in deprived areas than in non-deprived areas. This suggests that infrastructure and cyclability are not enough to increase cycling levels among disadvantaged populations. Further research on other barriers to cycling among disadvantaged populations is required.",
+          "identifier": {
+            "@type": "PropertyValue",
+            "propertyID": "DOI",
+            "value": "10.5198/jtlu.2021.1781"
+          },
+          "sameAs": "https://doi.org/10.5198/jtlu.2021.1781",
+          "pagination": "693-714",
+          "pageStart": "693",
+          "pageEnd": "714"
+        }
+        </script>
+---
+
+<!-- Generated by scripts/generate-publications.py; edit data/publications.bib or .yml instead. -->
+
+[← All publications](../publications.qmd)
+
+*Journal of Transport and Land Use* · 2021 · Volume 14 · Issue 1 · Pages 693-714
+
+[DOI: 10.5198/jtlu.2021.1781](<https://doi.org/10.5198/jtlu.2021.1781>)
+
+## Abstract
+
+Cycling can be particularly beneﬁcial for socioeconomically disadvantaged populations for two main reasons. First, cycling enables access to opportunities that may be unaﬀordable by other modes. Second, cycling increases physical activity levels and, consequently, improves health. In this context, we analyze the extent to which socioeconomic disadvantage impacts cycling participation and cycling duration for both leisure and utility cycling. Then, we examine whether socioeconomic inequalities in cycling participation can be explained by the environment in which disadvantaged populations live. The study population includes 167,178 individuals, residing in 2,931 areas, and 326 Local Authorities. Data on individual factors were drawn from the Active Lives Survey and data on environmental factors from several sources. Descriptive statistics and multilevel regression models were estimated. We found that the likelihood of cycling is lower among people living in deprived areas than among people living in non-deprived areas. This diﬀerence is signiﬁcant for leisure, but also for utility cycling when controlling for individual and environmental factors. However, cyclists living in deprived areas are more likely to cycle longer per week than cyclists living in non-deprived areas, particularly for utility cycling. We also found that cycling infrastructure and greater levels of cyclability are higher in deprived areas than in non-deprived areas. This suggests that infrastructure and cyclability are not enough to increase cycling levels among disadvantaged populations. Further research on other barriers to cycling among disadvantaged populations is required.
+
+## Related resources
+
+[Code](<https://github.com/eugenividal/Paper-2>) · [Slides](<../slides/infrastructure-is-not-enough/Presentationv2.html>)

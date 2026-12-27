@@ -1,0 +1,90 @@
+---
+title: "Cycling and socioeconomic (dis)advantage"
+author:
+  - "Eugeni Vidal-Tortosa"
+  - "Eva Heinen"
+  - "Robin Lovelace"
+lang: en
+description: "Advances in Transport Policy and Planning (2022)."
+format:
+  html:
+    include-in-header:
+      text: |
+        <meta name="google-site-verification" content="ddPZrTz8TuaEweUTnEQgxnHoVmd_y_unirRTl_BbVFE" />
+        <link rel="canonical" href="https://eugenividal.github.io/publications/vidal-tortosa_cycling_2022.html" />
+        <meta name="citation_title" content="Cycling and socioeconomic (dis)advantage" />
+        <meta name="citation_author" content="Eugeni Vidal-Tortosa" />
+        <meta name="citation_author" content="Eva Heinen" />
+        <meta name="citation_author" content="Robin Lovelace" />
+        <meta name="citation_publication_date" content="2022" />
+        <meta name="citation_abstract_html_url" content="https://eugenividal.github.io/publications/vidal-tortosa_cycling_2022.html" />
+        <meta name="citation_book_title" content="Advances in Transport Policy and Planning" />
+        <meta name="citation_volume" content="10" />
+        <meta name="citation_publisher" content="Elsevier" />
+        <meta name="citation_isbn" content="978-0-323-90156-7" />
+        <meta name="citation_firstpage" content="211" />
+        <meta name="citation_lastpage" content="233" />
+        <meta name="citation_doi" content="10.1016/bs.atpp.2022.04.009" />
+        <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "Chapter",
+          "@id": "https://eugenividal.github.io/publications/vidal-tortosa_cycling_2022.html#publication",
+          "url": "https://eugenividal.github.io/publications/vidal-tortosa_cycling_2022.html",
+          "name": "Cycling and socioeconomic (dis)advantage",
+          "headline": "Cycling and socioeconomic (dis)advantage",
+          "datePublished": "2022",
+          "mainEntityOfPage": "https://eugenividal.github.io/publications/vidal-tortosa_cycling_2022.html",
+          "author": [
+            {
+              "@type": "Person",
+              "name": "Eugeni Vidal-Tortosa",
+              "@id": "https://eugenividal.github.io/#person",
+              "sameAs": "https://orcid.org/0000-0001-5199-4103"
+            },
+            {
+              "@type": "Person",
+              "name": "Eva Heinen"
+            },
+            {
+              "@type": "Person",
+              "name": "Robin Lovelace"
+            }
+          ],
+          "isPartOf": {
+            "@type": "Book",
+            "name": "Advances in Transport Policy and Planning"
+          },
+          "abstract": "The socioeconomically disadvantaged have much to gain from cycling uptake, as they are most likely to suffer transport disadvantage and be less physically active. This chapter reviews research on “cycling and socioeconomic disadvantage” from two different perspectives: (1) socioeconomic inequalities in cycling levels and (2) spatial inequalities in the provision of cycling facilities. We found evidence of variable relationships between socioeconomic disadvantage and cycling levels. In European “high-cycling” countries, all income groups seem to cycle with minor variations. In Western “low-cycling” countries such as the UK, Canada, and Australia, middle- and high-income groups tend to cycle more. By contrast, in the US, slightly higher levels of cycling among low-income groups or no significant differences were found. In South America, there is a consistent negative association between income and cycling. Education was found positively associated with cycling in Europe, North America, and Oceania, but negatively in South America. Most studies found that disadvantaged populations have lower access to cycling networks and particularly to docked-based Bike Share Schemes (BSS). Dockless BSS may, however, help to reduce geographical inequalities relative to BSS. These results lead to the conclusion that socioeconomic inequalities in cycling should receive greater consideration in research into cycling uptake and in practice, at design, implementation, and monitoring stages of interventions to enable cycling uptake. Further work is needed in a range of areas relating to cycling and socioeconomic disadvantage, including research from both perspectives—socioeconomic inequalities in cycling levels and spatial inequalities in the provision of cycling facilities—in middle- and low-income countries, new methods to reliably assess spatial inequalities in the provision of cycling facilities, more insight into trends in inequalities, and in-depth analysis of the barriers to cycling among disadvantaged populations.",
+          "identifier": {
+            "@type": "PropertyValue",
+            "propertyID": "DOI",
+            "value": "10.1016/bs.atpp.2022.04.009"
+          },
+          "sameAs": "https://doi.org/10.1016/bs.atpp.2022.04.009",
+          "pagination": "211-233",
+          "pageStart": "211",
+          "pageEnd": "233",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Elsevier"
+          }
+        }
+        </script>
+---
+
+<!-- Generated by scripts/generate-publications.py; edit data/publications.bib or .yml instead. -->
+
+[← All publications](../publications.qmd)
+
+*Advances in Transport Policy and Planning* · 2022 · Volume 10 · Pages 211-233
+
+[DOI: 10.1016/bs.atpp.2022.04.009](<https://doi.org/10.1016/bs.atpp.2022.04.009>)
+
+## Abstract
+
+The socioeconomically disadvantaged have much to gain from cycling uptake, as they are most likely to suffer transport disadvantage and be less physically active. This chapter reviews research on “cycling and socioeconomic disadvantage” from two different perspectives: (1) socioeconomic inequalities in cycling levels and (2) spatial inequalities in the provision of cycling facilities. We found evidence of variable relationships between socioeconomic disadvantage and cycling levels. In European “high-cycling” countries, all income groups seem to cycle with minor variations. In Western “low-cycling” countries such as the UK, Canada, and Australia, middle- and high-income groups tend to cycle more. By contrast, in the US, slightly higher levels of cycling among low-income groups or no significant differences were found. In South America, there is a consistent negative association between income and cycling. Education was found positively associated with cycling in Europe, North America, and Oceania, but negatively in South America. Most studies found that disadvantaged populations have lower access to cycling networks and particularly to docked-based Bike Share Schemes (BSS). Dockless BSS may, however, help to reduce geographical inequalities relative to BSS. These results lead to the conclusion that socioeconomic inequalities in cycling should receive greater consideration in research into cycling uptake and in practice, at design, implementation, and monitoring stages of interventions to enable cycling uptake. Further work is needed in a range of areas relating to cycling and socioeconomic disadvantage, including research from both perspectives—socioeconomic inequalities in cycling levels and spatial inequalities in the provision of cycling facilities—in middle- and low-income countries, new methods to reliably assess spatial inequalities in the provision of cycling facilities, more insight into trends in inequalities, and in-depth analysis of the barriers to cycling among disadvantaged populations.
+
+## Related resources
+
+[Code](<https://github.com/eugenividal/Book_chapter>)
