@@ -8,7 +8,7 @@ editor: visual
 # Publications
 
 ::: lead
-Peer-reviewed publications and other research outputs. Select a publication title to read its abstract, access the DOI and find related code, data and materials. Abstracts are reproduced from the bibliographic records when available.
+Peer-reviewed publications and other research outputs. Select a publication title to open its individual page, read the abstract, access the DOI and find related code, data and materials. Abstracts are reproduced from the bibliographic records when available.
 :::
 
 ```{r}
@@ -95,7 +95,7 @@ pubs <- pubs |> mutate(year_sort = suppressWarnings(as.numeric(year))) |>
 cat("## Publication overview\n\n")
 overview <- pubs |>
   transmute(Year = year,
-    Publication = paste0("[", vapply(title, clean_text, character(1)), "](#pub-", bibtexkey, ")"),
+    Publication = paste0("[", vapply(title, clean_text, character(1)), "](publications/", bibtexkey, ".html)"),
     Authors = vapply(author, format_authors, character(1)),
     Venue = ifelse(!is.na(journal) & journal != "", paste0("*", vapply(journal, clean_text, character(1)), "*"),
       ifelse(!is.na(booktitle) & booktitle != "", paste0("*", vapply(booktitle, clean_text, character(1)), "*"), "")))
@@ -110,6 +110,7 @@ for (i in seq_len(nrow(pubs))) {
   if (nzchar(venue)) cat("*", venue, "*\n\n", sep = "")
   abstract <- clean_text(p$abstract)
   if (nzchar(abstract)) cat("**Abstract.** ", abstract, "\n\n", sep = "")
+  cat("[Publication page](publications/", p$bibtexkey, ".html)\n\n", sep = "")
   links <- make_resources(as.character(p$bibtexkey), p$doi, p$url)
   if (nzchar(links)) cat("**Resources:** ", links, "\n\n", sep = "")
 }

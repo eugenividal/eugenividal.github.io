@@ -1,0 +1,91 @@
+---
+title: "Socioeconomic inequalities in cycling safety: An analysis of cycling injury risk by residential deprivation level in England"
+author:
+  - "Eugeni Vidal-Tortosa"
+  - "Robin Lovelace"
+  - "Eva Heinen"
+  - "Richard P. Mann"
+lang: en
+description: "Journal of Transport & Health (2021)."
+format:
+  html:
+    include-in-header:
+      text: |
+        <meta name="google-site-verification" content="ddPZrTz8TuaEweUTnEQgxnHoVmd_y_unirRTl_BbVFE" />
+        <link rel="canonical" href="https://eugenividal.github.io/publications/vidal_tortosa_socioeconomic_2021.html" />
+        <meta name="citation_title" content="Socioeconomic inequalities in cycling safety: An analysis of cycling injury risk by residential deprivation level in England" />
+        <meta name="citation_author" content="Eugeni Vidal-Tortosa" />
+        <meta name="citation_author" content="Robin Lovelace" />
+        <meta name="citation_author" content="Eva Heinen" />
+        <meta name="citation_author" content="Richard P. Mann" />
+        <meta name="citation_publication_date" content="2021/12" />
+        <meta name="citation_abstract_html_url" content="https://eugenividal.github.io/publications/vidal_tortosa_socioeconomic_2021.html" />
+        <meta name="citation_journal_title" content="Journal of Transport &amp; Health" />
+        <meta name="citation_volume" content="23" />
+        <meta name="citation_firstpage" content="101291" />
+        <meta name="citation_doi" content="10.1016/j.jth.2021.101291" />
+        <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "ScholarlyArticle",
+          "@id": "https://eugenividal.github.io/publications/vidal_tortosa_socioeconomic_2021.html#publication",
+          "url": "https://eugenividal.github.io/publications/vidal_tortosa_socioeconomic_2021.html",
+          "name": "Socioeconomic inequalities in cycling safety: An analysis of cycling injury risk by residential deprivation level in England",
+          "headline": "Socioeconomic inequalities in cycling safety: An analysis of cycling injury risk by residential deprivation level in England",
+          "datePublished": "2021-12",
+          "mainEntityOfPage": "https://eugenividal.github.io/publications/vidal_tortosa_socioeconomic_2021.html",
+          "author": [
+            {
+              "@type": "Person",
+              "name": "Eugeni Vidal-Tortosa",
+              "@id": "https://eugenividal.github.io/#person",
+              "sameAs": "https://orcid.org/0000-0001-5199-4103"
+            },
+            {
+              "@type": "Person",
+              "name": "Robin Lovelace"
+            },
+            {
+              "@type": "Person",
+              "name": "Eva Heinen"
+            },
+            {
+              "@type": "Person",
+              "name": "Richard P. Mann"
+            }
+          ],
+          "isPartOf": {
+            "@type": "PublicationVolume",
+            "volumeNumber": "23",
+            "isPartOf": {
+              "@type": "Periodical",
+              "name": "Journal of Transport & Health"
+            }
+          },
+          "abstract": "Introduction: Previous studies have found a positive association between cycling injury risk and residential deprivation. However, most of these studies focused on serious and fatal injuries, children, and a specific point in time. This study explores i) inequalities in cycling injury risk by residential deprivation for all recorded casualties (slight, serious, and fatal) in England, ii) whether these inequalities vary by sex and age, and iii) how they have changed over time. Methods: Using the STATS19 database of road traffic casualties in Britain, the English National Travel Survey, and population estimates for England over the six-year period 2014–2019, we estimated the ratio of slight, serious, and fatal cycling casualties per billion kilometres cycled by residential Index of Multiple Deprivation (IMD) quintile; by residential IMD quintile and sex and age group; and by residential IMD quintile and year. Results: We found that the higher the level of residential deprivation, the higher the slight and serious cycling injury risk. The fatal cycling injury risk was also higher in individuals from the most deprived areas. Inequalities were particularly large for children, with slight and serious rates three times higher for children from the most deprived areas than for children from the least deprived areas. We also found that the linear trend lines of the slight and serious injury rates between 2014 and 2019 declined in the least deprived quintiles but not in the most deprived quintiles, which suggests that inequalities in slight and serious cycling injuries may have grown over the last years. Conclusion: This study found that people from deprived areas are at higher risk of cycling injury for all types of severity; that children from deprived areas are most at risk; and that these in­ equalities may have recently increased.",
+          "identifier": {
+            "@type": "PropertyValue",
+            "propertyID": "DOI",
+            "value": "10.1016/j.jth.2021.101291"
+          },
+          "sameAs": "https://doi.org/10.1016/j.jth.2021.101291",
+          "pagination": "101291"
+        }
+        </script>
+---
+
+<!-- Generated by scripts/generate-publications.py; edit data/publications.bib or .yml instead. -->
+
+[← All publications](../publications.qmd)
+
+*Journal of Transport & Health* · 2021 · Volume 23 · Article 101291
+
+[DOI: 10.1016/j.jth.2021.101291](<https://doi.org/10.1016/j.jth.2021.101291>)
+
+## Abstract
+
+Introduction: Previous studies have found a positive association between cycling injury risk and residential deprivation. However, most of these studies focused on serious and fatal injuries, children, and a specific point in time. This study explores i) inequalities in cycling injury risk by residential deprivation for all recorded casualties (slight, serious, and fatal) in England, ii) whether these inequalities vary by sex and age, and iii) how they have changed over time. Methods: Using the STATS19 database of road traffic casualties in Britain, the English National Travel Survey, and population estimates for England over the six-year period 2014–2019, we estimated the ratio of slight, serious, and fatal cycling casualties per billion kilometres cycled by residential Index of Multiple Deprivation (IMD) quintile; by residential IMD quintile and sex and age group; and by residential IMD quintile and year. Results: We found that the higher the level of residential deprivation, the higher the slight and serious cycling injury risk. The fatal cycling injury risk was also higher in individuals from the most deprived areas. Inequalities were particularly large for children, with slight and serious rates three times higher for children from the most deprived areas than for children from the least deprived areas. We also found that the linear trend lines of the slight and serious injury rates between 2014 and 2019 declined in the least deprived quintiles but not in the most deprived quintiles, which suggests that inequalities in slight and serious cycling injuries may have grown over the last years. Conclusion: This study found that people from deprived areas are at higher risk of cycling injury for all types of severity; that children from deprived areas are most at risk; and that these in­ equalities may have recently increased.
+
+## Related resources
+
+[Code](<https://github.com/eugenividal/Paper-3>) · [Slides](<../slides/socioeconomic-inequalities-in-cycling-safety/Presentation_paper3.html>)

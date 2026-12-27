@@ -1,5 +1,33 @@
 ---
 title: "Eugeni Vidal-Tortosa"
+format:
+  html:
+    include-in-header:
+      text: |
+        <meta name="google-site-verification" content="ddPZrTz8TuaEweUTnEQgxnHoVmd_y_unirRTl_BbVFE" />
+        <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "Person",
+          "@id": "https://eugenividal.github.io/#person",
+          "name": "Eugeni Vidal-Tortosa",
+          "url": "https://eugenividal.github.io/",
+          "image": "https://eugenividal.github.io/images/jo4.jpg",
+          "jobTitle": "Mobility researcher",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "Universitat Autònoma de Barcelona",
+            "url": "https://www.uab.cat/"
+          },
+          "sameAs": [
+            "https://orcid.org/0000-0001-5199-4103",
+            "https://portalrecerca.uab.cat/es/persons/eugeni-vidal-tortosa",
+            "https://github.com/eugenividal",
+            "https://www.linkedin.com/in/eugeni-vidal-tortosa-8178a73b8/",
+            "https://scholar.google.co.uk/citations?user=NGZCoqYAAAAJ&hl=en&oi=ao"
+          ]
+        }
+        </script>
 ---
 
 ::: {.homepage-container}

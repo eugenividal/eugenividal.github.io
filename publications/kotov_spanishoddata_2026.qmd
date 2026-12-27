@@ -1,0 +1,104 @@
+---
+title: "spanishoddata: A package for accessing and working with Spanish Open Mobility Big Data"
+author:
+  - "Egor Kotov"
+  - "Eugeni Vidal-Tortosa"
+  - "Oliva G. Cantú-Ros"
+  - "Javier Burrieza-Galán"
+  - "Ricardo Herranz"
+  - "Tania Gullón Muñoz-Repiso"
+  - "Robin Lovelace"
+lang: en
+description: "Environment and Planning B: Urban Analytics and City Science (2026)."
+format:
+  html:
+    include-in-header:
+      text: |
+        <meta name="google-site-verification" content="ddPZrTz8TuaEweUTnEQgxnHoVmd_y_unirRTl_BbVFE" />
+        <link rel="canonical" href="https://eugenividal.github.io/publications/kotov_spanishoddata_2026.html" />
+        <meta name="citation_title" content="spanishoddata: A package for accessing and working with Spanish Open Mobility Big Data" />
+        <meta name="citation_author" content="Egor Kotov" />
+        <meta name="citation_author" content="Eugeni Vidal-Tortosa" />
+        <meta name="citation_author" content="Oliva G. Cantú-Ros" />
+        <meta name="citation_author" content="Javier Burrieza-Galán" />
+        <meta name="citation_author" content="Ricardo Herranz" />
+        <meta name="citation_author" content="Tania Gullón Muñoz-Repiso" />
+        <meta name="citation_author" content="Robin Lovelace" />
+        <meta name="citation_publication_date" content="2026/01" />
+        <meta name="citation_abstract_html_url" content="https://eugenividal.github.io/publications/kotov_spanishoddata_2026.html" />
+        <meta name="citation_journal_title" content="Environment and Planning B: Urban Analytics and City Science" />
+        <meta name="citation_firstpage" content="23998083251415040" />
+        <meta name="citation_doi" content="10.1177/23998083251415040" />
+        <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "ScholarlyArticle",
+          "@id": "https://eugenividal.github.io/publications/kotov_spanishoddata_2026.html#publication",
+          "url": "https://eugenividal.github.io/publications/kotov_spanishoddata_2026.html",
+          "name": "spanishoddata: A package for accessing and working with Spanish Open Mobility Big Data",
+          "headline": "spanishoddata: A package for accessing and working with Spanish Open Mobility Big Data",
+          "datePublished": "2026-01",
+          "mainEntityOfPage": "https://eugenividal.github.io/publications/kotov_spanishoddata_2026.html",
+          "author": [
+            {
+              "@type": "Person",
+              "name": "Egor Kotov"
+            },
+            {
+              "@type": "Person",
+              "name": "Eugeni Vidal-Tortosa",
+              "@id": "https://eugenividal.github.io/#person",
+              "sameAs": "https://orcid.org/0000-0001-5199-4103"
+            },
+            {
+              "@type": "Person",
+              "name": "Oliva G. Cantú-Ros"
+            },
+            {
+              "@type": "Person",
+              "name": "Javier Burrieza-Galán"
+            },
+            {
+              "@type": "Person",
+              "name": "Ricardo Herranz"
+            },
+            {
+              "@type": "Person",
+              "name": "Tania Gullón Muñoz-Repiso"
+            },
+            {
+              "@type": "Person",
+              "name": "Robin Lovelace"
+            }
+          ],
+          "isPartOf": {
+            "@type": "Periodical",
+            "name": "Environment and Planning B: Urban Analytics and City Science"
+          },
+          "abstract": "We present spanishoddata, an R package that enables fast and efﬁcient access to Spain’s open, high-resolution origin-destination human mobility datasets, derived from anonymised mobilephone records and released by the Ministry of Transport and Sustainable Mobility. The package directly addresses challenges of data accessibility, reproducibility, and efﬁcient processing identiﬁed in prior studies. spanishoddata automates retrieval from the ofﬁcial source, performs ﬁle and schema validation, and converts the data to efﬁcient, analysis-ready formats (DuckDB and Parquet) that enable multi-month and multi-year analysis on consumer-grade hardware. The interface handles complexities associated with these datasets, enabling a wide range of people –from data science beginners to experienced practitioners with domain expertise – to start using the data with just a few lines of code. We demonstrate the utility of the package with example applications in urban transport planning, such as assessing cycling potential or understanding mobility patterns by activity type. By simplifying data access and promoting reproducible workﬂows, spanishoddata lowers the barrier to entry for researchers, policymakers, transport planners or anyone seeking to leverage mobility datasets.",
+          "identifier": {
+            "@type": "PropertyValue",
+            "propertyID": "DOI",
+            "value": "10.1177/23998083251415040"
+          },
+          "sameAs": "https://doi.org/10.1177/23998083251415040",
+          "pagination": "23998083251415040"
+        }
+        </script>
+---
+
+<!-- Generated by scripts/generate-publications.py; edit data/publications.bib or .yml instead. -->
+
+[← All publications](../publications.qmd)
+
+*Environment and Planning B: Urban Analytics and City Science* · 2026 · Article 23998083251415040
+
+[DOI: 10.1177/23998083251415040](<https://doi.org/10.1177/23998083251415040>)
+
+## Abstract
+
+We present spanishoddata, an R package that enables fast and efﬁcient access to Spain’s open, high-resolution origin-destination human mobility datasets, derived from anonymised mobilephone records and released by the Ministry of Transport and Sustainable Mobility. The package directly addresses challenges of data accessibility, reproducibility, and efﬁcient processing identiﬁed in prior studies. spanishoddata automates retrieval from the ofﬁcial source, performs ﬁle and schema validation, and converts the data to efﬁcient, analysis-ready formats (DuckDB and Parquet) that enable multi-month and multi-year analysis on consumer-grade hardware. The interface handles complexities associated with these datasets, enabling a wide range of people –from data science beginners to experienced practitioners with domain expertise – to start using the data with just a few lines of code. We demonstrate the utility of the package with example applications in urban transport planning, such as assessing cycling potential or understanding mobility patterns by activity type. By simplifying data access and promoting reproducible workﬂows, spanishoddata lowers the barrier to entry for researchers, policymakers, transport planners or anyone seeking to leverage mobility datasets.
+
+## Related resources
+
+[Code](<https://github.com/Robinlovelace/spanishoddata_paper>) · [Supplement](<https://doi.org/10.5281/zenodo.15207374>)

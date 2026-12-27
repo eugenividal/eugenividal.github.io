@@ -1,0 +1,103 @@
+---
+title: "Active commuting to and from school among Spanish adolescents: social inequalities and environmental characteristics"
+author:
+  - "Eugeni Vidal-Tortosa"
+  - "Pablo Campos-Garzón"
+  - "Ana Ruiz-Alarcón"
+  - "Javier Molina-García"
+  - "Jason Gilliland"
+  - "Palma Chillón"
+lang: en
+description: "Health & Place (2026)."
+format:
+  html:
+    include-in-header:
+      text: |
+        <meta name="google-site-verification" content="ddPZrTz8TuaEweUTnEQgxnHoVmd_y_unirRTl_BbVFE" />
+        <link rel="canonical" href="https://eugenividal.github.io/publications/vidal-tortosa_active_2026.html" />
+        <meta name="citation_title" content="Active commuting to and from school among Spanish adolescents: social inequalities and environmental characteristics" />
+        <meta name="citation_author" content="Eugeni Vidal-Tortosa" />
+        <meta name="citation_author" content="Pablo Campos-Garzón" />
+        <meta name="citation_author" content="Ana Ruiz-Alarcón" />
+        <meta name="citation_author" content="Javier Molina-García" />
+        <meta name="citation_author" content="Jason Gilliland" />
+        <meta name="citation_author" content="Palma Chillón" />
+        <meta name="citation_publication_date" content="2026/07" />
+        <meta name="citation_abstract_html_url" content="https://eugenividal.github.io/publications/vidal-tortosa_active_2026.html" />
+        <meta name="citation_journal_title" content="Health &amp; Place" />
+        <meta name="citation_volume" content="100" />
+        <meta name="citation_firstpage" content="103686" />
+        <meta name="citation_doi" content="10.1016/j.healthplace.2026.103686" />
+        <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "ScholarlyArticle",
+          "@id": "https://eugenividal.github.io/publications/vidal-tortosa_active_2026.html#publication",
+          "url": "https://eugenividal.github.io/publications/vidal-tortosa_active_2026.html",
+          "name": "Active commuting to and from school among Spanish adolescents: social inequalities and environmental characteristics",
+          "headline": "Active commuting to and from school among Spanish adolescents: social inequalities and environmental characteristics",
+          "datePublished": "2026-07",
+          "mainEntityOfPage": "https://eugenividal.github.io/publications/vidal-tortosa_active_2026.html",
+          "author": [
+            {
+              "@type": "Person",
+              "name": "Eugeni Vidal-Tortosa",
+              "@id": "https://eugenividal.github.io/#person",
+              "sameAs": "https://orcid.org/0000-0001-5199-4103"
+            },
+            {
+              "@type": "Person",
+              "name": "Pablo Campos-Garzón"
+            },
+            {
+              "@type": "Person",
+              "name": "Ana Ruiz-Alarcón"
+            },
+            {
+              "@type": "Person",
+              "name": "Javier Molina-García"
+            },
+            {
+              "@type": "Person",
+              "name": "Jason Gilliland"
+            },
+            {
+              "@type": "Person",
+              "name": "Palma Chillón"
+            }
+          ],
+          "isPartOf": {
+            "@type": "PublicationVolume",
+            "volumeNumber": "100",
+            "isPartOf": {
+              "@type": "Periodical",
+              "name": "Health & Place"
+            }
+          },
+          "abstract": "This study examined how socioeconomic status (SES) and parental migration background are associated with two outcomes of active commuting to and from school (ACS): usual travel mode and weekly active trips. It also explored whether home-neighbourhood environmental characteristics help explain these social patterns. We used cross-sectional survey and geospatial data for 366 urban adolescents in Spain. Multilevel regression models examined associations sequentially, first adjusting for sociodemographic variables, then for environmental factors. Adolescents from more disadvantaged backgrounds were more likely to engage in ACS, with inequalities more pronounced for trips from school. Higher SES was associated with lower odds of using active modes to school (OR = 0.72, 95% CI: 0.55–0.93) and from school (OR = 0.70, 95% CI: 0.54–0.92), and with fewer weekly active trips to school (IRR = 0.90, 95% CI: 0.82–1.00) and from school (IRR = 0.90, 95% CI: 0.83–0.99) in the sociodemographic models. Having no parental migration background was associated with lower odds of using active modes from school (OR = 0.46, 95% CI: 0.21–1.00). These associations were attenuated and no longer statistically significant after adjustment for environmental characteristics, with home–school distance emerging as the strongest predictor. These findings suggest that ACS may represent an important opportunity to help reduce broader physical activity disparities, and that environmental characteristics, particularly home–school distance, may help explain observed inequalities. Policy efforts should prioritise support for adolescents who already rely on ACS, particularly on trips from school, by ensuring proximity, walkable environments, and integrated infrastructure and education initiatives.",
+          "identifier": {
+            "@type": "PropertyValue",
+            "propertyID": "DOI",
+            "value": "10.1016/j.healthplace.2026.103686"
+          },
+          "sameAs": "https://doi.org/10.1016/j.healthplace.2026.103686",
+          "pagination": "103686"
+        }
+        </script>
+---
+
+<!-- Generated by scripts/generate-publications.py; edit data/publications.bib or .yml instead. -->
+
+[← All publications](../publications.qmd)
+
+*Health & Place* · 2026 · Volume 100 · Article 103686
+
+[DOI: 10.1016/j.healthplace.2026.103686](<https://doi.org/10.1016/j.healthplace.2026.103686>)
+
+## Abstract
+
+This study examined how socioeconomic status (SES) and parental migration background are associated with two outcomes of active commuting to and from school (ACS): usual travel mode and weekly active trips. It also explored whether home-neighbourhood environmental characteristics help explain these social patterns. We used cross-sectional survey and geospatial data for 366 urban adolescents in Spain. Multilevel regression models examined associations sequentially, first adjusting for sociodemographic variables, then for environmental factors. Adolescents from more disadvantaged backgrounds were more likely to engage in ACS, with inequalities more pronounced for trips from school. Higher SES was associated with lower odds of using active modes to school (OR = 0.72, 95% CI: 0.55–0.93) and from school (OR = 0.70, 95% CI: 0.54–0.92), and with fewer weekly active trips to school (IRR = 0.90, 95% CI: 0.82–1.00) and from school (IRR = 0.90, 95% CI: 0.83–0.99) in the sociodemographic models. Having no parental migration background was associated with lower odds of using active modes from school (OR = 0.46, 95% CI: 0.21–1.00). These associations were attenuated and no longer statistically significant after adjustment for environmental characteristics, with home–school distance emerging as the strongest predictor. These findings suggest that ACS may represent an important opportunity to help reduce broader physical activity disparities, and that environmental characteristics, particularly home–school distance, may help explain observed inequalities. Policy efforts should prioritise support for adolescents who already rely on ACS, particularly on trips from school, by ensuring proximity, walkable environments, and integrated infrastructure and education initiatives.
+
+## Related resources
+
+[Code](<https://github.com/eugenividal/acs_inequalities>) · [Slides](<../slides/acs-inequalities-slides/acs-inequalities-slides.html>)
