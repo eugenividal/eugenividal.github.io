@@ -1,5 +1,6 @@
 ---
 title: "Publications"
+description: "Peer-reviewed research on cycling, active travel, transport inequalities, safety, infrastructure and urban mobility by Eugeni Vidal-Tortosa."
 format: html
 editor: visual
 ---
@@ -7,123 +8,93 @@ editor: visual
 # Publications
 
 ::: lead
-Publications and other research outputs. Whenever possible, I also include the code, data, presentations and other related resources.
+Peer-reviewed publications and other research outputs. Select a publication title to read its abstract, access the DOI and find related code, data and materials. Abstracts are reproduced from the bibliographic records when available.
 :::
 
 ```{r}
 #| echo: false
 #| message: false
 #| warning: false
+#| results: asis
 
 library(bib2df)
 library(dplyr)
 library(stringr)
-library(knitr)
 library(yaml)
 library(purrr)
+library(knitr)
 
 pubs <- bib2df("data/publications.bib")
 extra <- yaml::read_yaml("data/publications.yml")
-
-# Standardise column names to lowercase
 names(pubs) <- tolower(names(pubs))
-
-# Add missing columns if needed
-if (!"doi" %in% names(pubs)) pubs$doi <- NA_character_
-if (!"url" %in% names(pubs)) pubs$url <- NA_character_
-if (!"journal" %in% names(pubs)) pubs$journal <- NA_character_
-if (!"booktitle" %in% names(pubs)) pubs$booktitle <- NA_character_
+for (field in c("doi", "url", "journal", "booktitle", "abstract")) {
+  if (!field %in% names(pubs)) pubs[[field]] <- NA_character_
+}
 
 clean_text <- function(x) {
+  if (length(x) == 0 || is.na(x)) return("")
   x |>
     str_replace_all("[{}]", "") |>
+    str_replace_all("\\\\&", "&") |>
+    str_replace_all("\\\\%", "%") |>
     str_replace_all("\\s+", " ") |>
     str_trim()
 }
 
 format_authors <- function(authors) {
   a <- unlist(str_split(authors, "\\s+and\\s+"))
-
-  # Remove braces
   a <- str_replace_all(a, "[{}]", "")
-
-  # Convert "Surname, Name" to "Surname"
-  a <- ifelse(
-    str_detect(a, ","),
-    str_trim(str_extract(a, "^[^,]+")),
-    str_trim(a)
-  )
-
-  # Clean specific Zotero oddities
+  a <- ifelse(str_detect(a, ","), str_trim(str_extract(a, "^[^,]+")), str_trim(a))
   a <- str_replace(a, "^Richard P Mann$", "Mann")
   a <- str_replace(a, "^Vidal Tortosa$", "Vidal-Tortosa")
-
-  # Bold your name
-  a <- ifelse(
-    a %in% c("Vidal-Tortosa", "Vidal Tortosa"),
-    "**Vidal-Tortosa**",
-    a
-  )
-
-  if (length(a) > 4) {
-    paste0(paste(a[1:3], collapse = ", "), ", *et al.*")
-  } else {
-    paste(a, collapse = ", ")
-  }
+  a <- ifelse(a %in% c("Vidal-Tortosa", "Vidal Tortosa"), "**Vidal-Tortosa**", a)
+  if (length(a) > 4) paste0(paste(a[1:3], collapse = ", "), ", *et al.*") else paste(a, collapse = ", ")
 }
 
 make_link <- function(label, url) {
   if (is.null(url) || length(url) == 0 || is.na(url) || url == "") return(NULL)
   paste0("[", label, "](", url, ")")
 }
-
 get_extra <- function(key, field) {
-  if (is.null(extra[[key]])) return(NULL)
-  if (is.null(extra[[key]][[field]])) return(NULL)
+  if (is.null(extra[[key]]) || is.null(extra[[key]][[field]])) return(NULL)
   extra[[key]][[field]]
 }
-
 make_resources <- function(key, doi, url) {
   links <- c()
-
-  if (!is.na(doi) && doi != "") {
-    links <- c(links, make_link("📄", paste0("https://doi.org/", doi)))
-  } else if (!is.na(url) && url != "") {
-    links <- c(links, make_link("📄", url))
-  }
-
-  links <- c(
-    links,
-    make_link("💻", get_extra(key, "github")),
-    make_link("🎤", get_extra(key, "slides")),
-    make_link("📊", get_extra(key, "data")),
-    make_link("🗺️", get_extra(key, "map")),
+  if (!is.na(doi) && doi != "") links <- c(links, make_link("Article (DOI)", paste0("https://doi.org/", doi)))
+  else if (!is.na(url) && url != "") links <- c(links, make_link("Article", url))
+  links <- c(links, make_link("Code", get_extra(key, "github")),
+    make_link("Slides", get_extra(key, "slides")),
+    make_link("Data", get_extra(key, "data")),
+    make_link("Map", get_extra(key, "map")),
     make_link("PDF", get_extra(key, "pdf")),
-    make_link("📎", get_extra(key, "supplement"))
-  )
-
-  if (length(links) == 0) return("")
+    make_link("Supplement", get_extra(key, "supplement")))
   paste(links, collapse = " · ")
 }
 
-pubs_table <- pubs |>
-  mutate(
-    key = as.character(bibtexkey),
-    Year = year,
-    Publication = clean_text(title),
-    Authors = sapply(author, format_authors),
-    Venue = case_when(
-      !is.na(journal) & journal != "" ~ paste0("*", clean_text(journal), "*"),
-      !is.na(booktitle) & booktitle != "" ~ paste0("*", clean_text(booktitle), "*"),
-      TRUE ~ ""
-    ),
-    Resources = pmap_chr(
-      list(key, doi, url),
-      function(key, doi, url) make_resources(key, doi, url)
-    )
-  ) |>
-  arrange(desc(Year)) |>
-  select(Year, Publication, Authors, Venue, Resources)
-
-kable(pubs_table, escape = FALSE)
+# A short overview followed by crawlable HTML headings and abstracts.
+# The bibliography remains the single source of publication metadata.
+pubs <- pubs |> mutate(year_sort = suppressWarnings(as.numeric(year))) |>
+  arrange(desc(year_sort), title)
+cat("## Publication overview\\n\\n")
+overview <- pubs |>
+  transmute(Year = year,
+    Publication = paste0("[", vapply(title, clean_text, character(1)), "](#pub-", bibtexkey, ")"),
+    Authors = vapply(author, format_authors, character(1)),
+    Venue = ifelse(!is.na(journal) & journal != "", paste0("*", vapply(journal, clean_text, character(1)), "*"),
+      ifelse(!is.na(booktitle) & booktitle != "", paste0("*", vapply(booktitle, clean_text, character(1)), "*"), "")))
+cat(knitr::kable(overview, format = "pipe", escape = FALSE), sep = "\\n")
+cat("\\n\\n## Abstracts and resources\\n\\n")
+for (i in seq_len(nrow(pubs))) {
+  p <- pubs[i, ]
+  title <- clean_text(p$title)
+  cat("### ", title, " {#pub-", p$bibtexkey, "}\\n\\n", sep = "")
+  cat("**", p$year, "** · ", format_authors(p$author), "\\n\\n", sep = "")
+  venue <- if (!is.na(p$journal) && nzchar(p$journal)) clean_text(p$journal) else clean_text(p$booktitle)
+  if (nzchar(venue)) cat("*", venue, "*\\n\\n", sep = "")
+  abstract <- clean_text(p$abstract)
+  if (nzchar(abstract)) cat("**Abstract.** ", abstract, "\\n\\n", sep = "")
+  links <- make_resources(as.character(p$bibtexkey), p$doi, p$url)
+  if (nzchar(links)) cat("**Resources:** ", links, "\\n\\n", sep = "")
+}
 ```
