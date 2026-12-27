@@ -35,8 +35,8 @@ clean_text <- function(x) {
   if (length(x) == 0 || is.na(x)) return("")
   x |>
     str_replace_all("[{}]", "") |>
-    str_replace_all("\\&", "&") |>
-    str_replace_all("\\%", "%") |>
+    str_replace_all("\\\\&", "&") |>
+    str_replace_all("\\\\%", "%") |>
     str_replace_all("\\s+", " ") |>
     str_trim()
 }
