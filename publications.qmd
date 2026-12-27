@@ -83,7 +83,7 @@ overview <- pubs |>
     Authors = vapply(author, format_authors, character(1)),
     Venue = ifelse(!is.na(journal) & journal != "", paste0("*", vapply(journal, clean_text, character(1)), "*"),
       ifelse(!is.na(booktitle) & booktitle != "", paste0("*", vapply(booktitle, clean_text, character(1)), "*"), "")))
-cat(knitr::kable(overview, format = "pipe", escape = FALSE), sep = "\n")
+cat(paste(knitr::kable(overview, format = "pipe", escape = FALSE), collapse = "\n"), "\n\n", sep = "")
 cat("\n\n## Abstracts and resources\n\n")
 for (i in seq_len(nrow(pubs))) {
   p <- pubs[i, ]
